@@ -1,3 +1,6 @@
-[submodule ".gitmodules/hass-opnsense"]
+[submodule "hass-opnsense"]
 	path = .gitmodules/hass-opnsense
 	url = https://github.com/travisghansen/hass-opnsense
+[submodule "afvalinfo"]
+	path = .gitmodules/afvalinfo
+	url = https://github.com/heyajohnny/afvalinfo
