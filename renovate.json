@@ -1,0 +1,16 @@
+{
+  "$schema": "https://renovatebot.com",
+  "extends": [
+    "config:recommended"
+  ],
+  "git-submodules": {
+    "enabled": true
+  },
+  "packageRules": [
+    {
+      "matchManagers": ["git-submodules"],
+      "matchPackageNames": ["travisghansen/hass-opnsense"],
+      "versioning": "semver"
+    }
+  ]
+}
