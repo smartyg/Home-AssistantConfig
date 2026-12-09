@@ -10,3 +10,6 @@
 [submodule "pyscript"]
 	path = .custom_components/pyscript
 	url = https://github.com/custom-components/pyscript
+[submodule "ha-samsungtv-smart"]
+	path = .custom_components/ha-samsungtv-smart
+	url = https://github.com/ollo69/ha-samsungtv-smart
