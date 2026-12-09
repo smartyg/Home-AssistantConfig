@@ -7,3 +7,6 @@
 [submodule "knmi"]
 	path = .custom_components/knmi
 	url = https://github.com/golles/ha-knmi
+[submodule "pyscript"]
+	path = .custom_components/pyscript
+	url = https://github.com/custom-components/pyscript
