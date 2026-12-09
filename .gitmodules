@@ -4,8 +4,8 @@
 [submodule "afvalinfo"]
 	path = .custom_components/afvalinfo
 	url = https://github.com/heyajohnny/afvalinfo
-[submodule "knmi"]
-	path = .custom_components/knmi
+[submodule "ha-knmi"]
+	path = .custom_components/ha-knmi
 	url = https://github.com/golles/ha-knmi
 [submodule "pyscript"]
 	path = .custom_components/pyscript
@@ -13,3 +13,6 @@
 [submodule "ha-samsungtv-smart"]
 	path = .custom_components/ha-samsungtv-smart
 	url = https://github.com/ollo69/ha-samsungtv-smart
+[submodule "scheduler-component"]
+	path = .custom_components/scheduler-component
+	url = https://github.com/nielsfaber/scheduler-component
