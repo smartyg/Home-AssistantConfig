@@ -1,0 +1,3 @@
+[submodule ".gitmodules/hass-opnsense"]
+	path = .gitmodules/hass-opnsense
+	url = https://github.com/travisghansen/hass-opnsense
