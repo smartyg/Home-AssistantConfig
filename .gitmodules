@@ -4,3 +4,6 @@
 [submodule "afvalinfo"]
 	path = .custom_components/afvalinfo
 	url = https://github.com/heyajohnny/afvalinfo
+[submodule "knmi"]
+	path = .custom_components/knmi
+	url = https://github.com/golles/ha-knmi
