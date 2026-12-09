@@ -16,3 +16,6 @@
 [submodule "scheduler-component"]
 	path = .custom_components/scheduler-component
 	url = https://github.com/nielsfaber/scheduler-component
+[submodule "ha-openwrt"]
+	path = .custom_components/ha-openwrt
+	url = https://github.com/faserf/ha-openwrt
